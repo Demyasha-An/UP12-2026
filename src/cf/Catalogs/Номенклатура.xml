@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="2.19">
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="2.19">
   <Catalog uuid="56bd08e6-6578-4682-95c2-84166fa4b6a1">
     <InternalInfo>
       <xr:GeneratedType name="CatalogObject.Номенклатура" category="Object"><xr:TypeId>547fefbd-a3bb-4ab8-b684-2113d583fc1e</xr:TypeId><xr:ValueId>66ddbe4c-a0ab-460a-95eb-0dd160d9a290</xr:ValueId></xr:GeneratedType>
@@ -38,6 +38,6 @@
           <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>4</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Any</v8:AllowedSign></v8:NumberQualifiers></Type>
         </Properties>
       </Attribute>
-    </ChildObjects>
+    <Attribute uuid="292bd504-55d1-482e-851d-11416f53a773"><Properties><Name>ВидНоменклатуры</Name><Type><v8:Type>cfg:CatalogRef.ВидыНоменклатуры</v8:Type></Type></Properties></Attribute></ChildObjects>
   </Catalog>
 </MetaDataObject>
