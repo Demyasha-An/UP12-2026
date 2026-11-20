@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="2.19">
+  <Catalog uuid="56bd08e6-6578-4682-95c2-84166fa4b6a1">
+    <InternalInfo>
+      <xr:GeneratedType name="CatalogObject.Номенклатура" category="Object"><xr:TypeId>547fefbd-a3bb-4ab8-b684-2113d583fc1e</xr:TypeId><xr:ValueId>66ddbe4c-a0ab-460a-95eb-0dd160d9a290</xr:ValueId></xr:GeneratedType>
+      <xr:GeneratedType name="CatalogRef.Номенклатура" category="Ref"><xr:TypeId>cb9a9c59-e437-42d9-ae12-9054b70aa612</xr:TypeId><xr:ValueId>4fda6aa1-adf6-40f2-8151-52e95c393512</xr:ValueId></xr:GeneratedType>
+      <xr:GeneratedType name="CatalogSelection.Номенклатура" category="Selection"><xr:TypeId>8395dd54-f304-4542-8570-e4bcba885141</xr:TypeId><xr:ValueId>ca8a2e49-27c8-4f46-80a0-559cbfbf7c92</xr:ValueId></xr:GeneratedType>
+      <xr:GeneratedType name="CatalogList.Номенклатура" category="List"><xr:TypeId>acc8df5e-8ea2-4f47-99cf-72d02b25a967</xr:TypeId><xr:ValueId>6436637b-0cec-4c32-9d1a-e1da8fc5141b</xr:ValueId></xr:GeneratedType>
+      <xr:GeneratedType name="CatalogManager.Номенклатура" category="Manager"><xr:TypeId>4f277c3d-424d-4a5b-b281-c30a3b845a7b</xr:TypeId><xr:ValueId>edd30d46-d5aa-4d62-87fa-bb7f65267ce6</xr:ValueId></xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>Номенклатура</Name>
+      <CodeLength>9</CodeLength>
+      <DescriptionLength>100</DescriptionLength>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="212ae439-2e10-4a2f-b00d-2465cc023d8d">
+        <Properties>
+          <Name>Артикул</Name>
+          <Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>20</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="ec52a6c0-5f17-4445-86c5-ac65a80ecce8">
+        <Properties>
+          <Name>Производитель</Name>
+          <Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>60</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="e06eae67-862f-493b-848d-037338351ecd">
+        <Properties>
+          <Name>МинимальныйОстаток</Name>
+          <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>10</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Any</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="c3b75451-169e-4656-bd72-453f8adbcf29">
+        <Properties>
+          <Name>СтавкаНДС</Name>
+          <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>4</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Any</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </Catalog>
+</MetaDataObject>
