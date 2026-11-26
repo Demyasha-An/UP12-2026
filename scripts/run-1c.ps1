@@ -1,14 +1,14 @@
-param(
+﻿param(
     [string[]]$Mode = @(),
     [int]$TimeoutSec = 180,
     [string]$Tag = 'run',
     [string]$File = '',
     [string]$Src = ''
 )
-# Пути вычисляются от расположения репозитория — работает на любом компе.
+# Paths are resolved relative to the repository location.
 $exe = 'C:\Program Files\1cv8\8.3.26.1318\bin\1cv8.exe'
 if (-not (Test-Path $exe)) { $exe = (Get-ChildItem 'C:\Program Files\1cv8\*\bin\1cv8.exe' | Select-Object -Last 1).FullName }
-$root = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
+$root = Split-Path -Parent $PSScriptRoot
 $base = Join-Path $root 'Исходники\База1С'
 if ($Src) { $src = $Src } else { $src = Join-Path $root 'src\cf' }
 $work = Join-Path $root '.work\c1'
@@ -48,6 +48,4 @@ if (-not $finished) {
 }
 if (Test-Path $res) { Write-Host "result=$(Get-Content $res)" } else { Write-Host 'no result file' }
 if (Test-Path $log) { Write-Host '--- log ---'; Get-Content $log -Encoding UTF8 | Out-String -Width 160 }
-
-# Дамп складывается в каталог рядом с логом
-if ((Test-Path $res) -and ($Mode -contains 'DUMP')) { Write-Host "dump dir: $work\$Tag" }
+if ($Mode -contains 'DUMP') { Write-Host ('dump dir: ' + $work + '\' + $Tag) }
