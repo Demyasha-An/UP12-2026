@@ -13,3 +13,9 @@
 *.tmp
 Thumbs.db
 desktop.ini
+.work/
+
+# Выгрузка сессии и служебные входные файлы
+12.json
+.qoder-input-files/
+Исходники/База1С/1Cv8JobScheduler/
