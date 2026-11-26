@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Style xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<Item name="AccentColor">
+		<Color>#07689F</Color>
+	</Item>
+	<Item name="ActivityColor">
+		<Color>#07689F</Color>
+	</Item>
+	<Item name="NavigationColor">
+		<Color>#07689F</Color>
+	</Item>
+	<Item name="AuxiliaryNavigationColor">
+		<Color>#40A6D9</Color>
+	</Item>
+	<Item name="ImportantColor">
+		<Color>#C0392B</Color>
+	</Item>
+	<Item name="BorderColor">
+		<Color>#B0C4D8</Color>
+	</Item>
+	<Item name="FormBackColor">
+		<Color>#F4F8FB</Color>
+	</Item>
+</Style>

@@ -226,7 +226,7 @@
 			<AllowedIncomingShareRequestTypes/>
 			<MainClientApplicationWindowMode>Normal</MainClientApplicationWindowMode>
 			<DefaultInterface/>
-			<DefaultStyle/>
+			<DefaultStyle>Style.Торговый</DefaultStyle>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation/>
 			<DetailedInformation/>
@@ -242,7 +242,7 @@
 			<CompatibilityMode>Version8_3_26</CompatibilityMode>
 			<DefaultConstantsForm/>
 		</Properties>
-		<ChildObjects><Subsystem>Товародвижение</Subsystem><Subsystem>Деньги</Subsystem><Subsystem>Персонал</Subsystem><Subsystem>Администрирование</Subsystem>
+		<ChildObjects><Style>Торговый</Style><Subsystem>Товародвижение</Subsystem><Subsystem>Деньги</Subsystem><Subsystem>Персонал</Subsystem><Subsystem>Администрирование</Subsystem>
 			<Language>Русский</Language>
 			<Catalog>Номенклатура</Catalog>
 		<Enum>ВидыКонтрагентов</Enum><Enum>ТипыСкладов</Enum><Role>Администратор</Role><Role>Бухгалтер</Role><Role>ЗаведующийСкладом</Role><Role>Кассир</Role><Role>МенеджерПоЗакупкам</Role><Role>Продавец</Role><Role>Руководитель</Role><Catalog>ВидыНоменклатуры</Catalog><Catalog>Контрагенты</Catalog><Catalog>Должности</Catalog><Catalog>Сотрудники</Catalog><Catalog>Склады</Catalog><Catalog>ВидыЦен</Catalog><Catalog>Пользователи</Catalog><AccumulationRegister>ОстаткиТоваров</AccumulationRegister><AccumulationRegister>Продажи</AccumulationRegister><AccumulationRegister>Взаиморасчеты</AccumulationRegister><AccumulationRegister>ДенежныеСредства</AccumulationRegister><Document>ПоступлениеТоваров</Document><Document>РеализацияТоваров</Document><Document>ВозвратОтКлиента</Document><Document>СписаниеТоваров</Document><Document>ПеремещениеТоваров</Document><Document>Инвентаризация</Document><Document>ПоступлениеДенег</Document><Document>РасходДенег</Document><Document>НачислениеЗарплаты</Document><ChartOfCalculationTypes>Начисления</ChartOfCalculationTypes><CalculationRegister>НачисленияСотрудникам</CalculationRegister><InformationRegister>ЦеныНоменклатуры</InformationRegister><InformationRegister>ШтатноеРасписание</InformationRegister><InformationRegister>НастройкиОповещений</InformationRegister><InformationRegister>СтатусыОбъектов</InformationRegister><CommonModule>СерверныеПроцедуры</CommonModule><ScheduledJob>ПроверкаСостоянияОбъектов</ScheduledJob></ChildObjects>
