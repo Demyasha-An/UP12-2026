@@ -9,7 +9,7 @@
       <xr:GeneratedType name="CatalogManager.Номенклатура" category="Manager"><xr:TypeId>4f277c3d-424d-4a5b-b281-c30a3b845a7b</xr:TypeId><xr:ValueId>edd30d46-d5aa-4d62-87fa-bb7f65267ce6</xr:ValueId></xr:GeneratedType>
     </InternalInfo>
     <Properties>
-      <Name>Номенклатура</Name>
+      <Name>Номенклатура</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Номенклатура</v8:content></v8:item></Synonym>
       <CodeLength>9</CodeLength>
       <DescriptionLength>100</DescriptionLength>
     </Properties>
