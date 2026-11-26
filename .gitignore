@@ -19,3 +19,6 @@ desktop.ini
 12.json
 .qoder-input-files/
 Исходники/База1С/1Cv8JobScheduler/
+
+# Выгрузки cf/dt (генерируются из базы заново)
+Выгрузка/
