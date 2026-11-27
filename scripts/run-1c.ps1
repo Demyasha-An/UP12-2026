@@ -6,8 +6,18 @@
     [string]$Src = ''
 )
 # Paths are resolved relative to the repository location.
-$exe = 'C:\Program Files\1cv8\8.3.26.1318\bin\1cv8.exe'
-if (-not (Test-Path $exe)) { $exe = (Get-ChildItem 'C:\Program Files\1cv8\*\bin\1cv8.exe' | Select-Object -Last 1).FullName }
+$exe = @(
+    'D:\1с\8.3.26.1318\bin\1cv8.exe',
+    'C:\Program Files\1cv8\8.3.26.1318\bin\1cv8.exe',
+    'C:\Program Files (x86)\1cv8\8.3.26.1318\bin\1cv8.exe'
+) | Where-Object { Test-Path $_ } | Select-Object -First 1
+if (-not $exe) {
+    $found = Get-ChildItem 'C:\Program Files\1cv8', 'C:\Program Files (x86)\1cv8', 'D:\1с', 'D:\1C', 'E:\1с', 'E:\1C' `
+        -Filter '1cv8.exe' -Recurse -Depth 3 -ErrorAction SilentlyContinue |
+        Sort-Object FullName -Descending | Select-Object -First 1
+    if ($found) { $exe = $found.FullName }
+}
+if (-not $exe) { throw '1cv8.exe not found: pass -Exe or install 1C platform' }
 $root = Split-Path -Parent $PSScriptRoot
 $base = Join-Path $root 'Исходники\База1С'
 if ($Src) { $src = $Src } else { $src = Join-Path $root 'src\cf' }
