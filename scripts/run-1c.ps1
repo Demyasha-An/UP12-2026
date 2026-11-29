@@ -43,6 +43,8 @@ foreach ($m in $Mode) {
     else { $list.Add($m) }
 }
 $list.Add('/DisableStartupDialogs')
+$list.Add('/N"dir"')
+$list.Add('/P""')
 $list.Add("/Out`"$log`"")
 $list.Add("/DumpResult`"$res`"")
 
