@@ -1,7 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CalculationTypePredefinedItems" version="2.19">
 	<Item id="a1c47d20-9b3e-4f6a-b8c1-5d2e7f3a901b">
 		<Name>ОсновноеНачисление</Name>
+		<Code/>
 		<Description>Основное начисление</Description>
 		<ActionPeriodIsBase>false</ActionPeriodIsBase>
 	</Item>

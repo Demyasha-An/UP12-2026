@@ -1,2 +1,57 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="2.19"><Enum uuid="ba1f236b-db14-491d-a49c-045a982f2f5b"><InternalInfo><xr:GeneratedType name="EnumRef.ТипыСкладов" category="Ref"><xr:TypeId>a4bb2c2d-3e4a-42e5-a2d7-25a684aac686</xr:TypeId><xr:ValueId>03df9031-5539-41d1-a9f9-484ce66694a9</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="EnumManager.ТипыСкладов" category="Manager"><xr:TypeId>032d78d1-1c62-40c3-a7ef-952e32015766</xr:TypeId><xr:ValueId>b63b7719-b9b0-45cc-8746-468ccfa0ab64</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="EnumList.ТипыСкладов" category="List"><xr:TypeId>92cbd19e-6b8f-42f6-9199-64b529c8c094</xr:TypeId><xr:ValueId>9134d8d6-523c-41e8-ba0a-5e8207796b15</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>ТипыСкладов</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Типы складов</v8:content></v8:item></Synonym></Properties><ChildObjects><EnumValue uuid="90896685-259a-40d9-af2c-a3337afab7cc"><Properties><Name>Склад</Name></Properties></EnumValue><EnumValue uuid="eb7f3999-368c-401d-b0dc-b14c3323a2ae"><Properties><Name>ТорговыйЗал</Name></Properties></EnumValue></ChildObjects></Enum></MetaDataObject>
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<Enum uuid="ba1f236b-db14-491d-a49c-045a982f2f5b">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыСкладов" category="Ref">
+				<xr:TypeId>a4bb2c2d-3e4a-42e5-a2d7-25a684aac686</xr:TypeId>
+				<xr:ValueId>03df9031-5539-41d1-a9f9-484ce66694a9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыСкладов" category="Manager">
+				<xr:TypeId>032d78d1-1c62-40c3-a7ef-952e32015766</xr:TypeId>
+				<xr:ValueId>b63b7719-b9b0-45cc-8746-468ccfa0ab64</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыСкладов" category="List">
+				<xr:TypeId>92cbd19e-6b8f-42f6-9199-64b529c8c094</xr:TypeId>
+				<xr:ValueId>9134d8d6-523c-41e8-ba0a-5e8207796b15</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ТипыСкладов</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Типы складов</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="90896685-259a-40d9-af2c-a3337afab7cc">
+				<Properties>
+					<Name>Склад</Name>
+					<Synonym/>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="eb7f3999-368c-401d-b0dc-b14c3323a2ae">
+				<Properties>
+					<Name>ТорговыйЗал</Name>
+					<Synonym/>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

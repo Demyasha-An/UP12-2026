@@ -1,2 +1,64 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="2.19"><Enum uuid="cdb16c76-1833-4349-9894-97d6429f68da"><InternalInfo><xr:GeneratedType name="EnumRef.ВидыКонтрагентов" category="Ref"><xr:TypeId>328d23d3-17e3-46ee-9997-e3b04fd6d21e</xr:TypeId><xr:ValueId>61d47a1a-9be0-4c93-9176-7d0d4a7b287e</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="EnumManager.ВидыКонтрагентов" category="Manager"><xr:TypeId>db6b2f6c-d8b3-4a41-82c2-2bebfadeef66</xr:TypeId><xr:ValueId>2fdfa54b-f4c4-44c1-be81-955e87747c1b</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="EnumList.ВидыКонтрагентов" category="List"><xr:TypeId>61101974-9198-416f-aca9-5a0468dd59e8</xr:TypeId><xr:ValueId>c521dfac-a4f4-42e3-8868-04de35a2e4f3</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>ВидыКонтрагентов</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Виды контрагентов</v8:content></v8:item></Synonym></Properties><ChildObjects><EnumValue uuid="f543c88a-e4ba-4001-a25e-715833c18217"><Properties><Name>Поставщик</Name></Properties></EnumValue><EnumValue uuid="274e2b1c-f76c-48d4-bb1c-adb1478fb297"><Properties><Name>Покупатель</Name></Properties></EnumValue><EnumValue uuid="9d576069-1955-440d-8f64-59a5f1beed10"><Properties><Name>ПоставщикИПокупатель</Name></Properties></EnumValue></ChildObjects></Enum></MetaDataObject>
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<Enum uuid="cdb16c76-1833-4349-9894-97d6429f68da">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыКонтрагентов" category="Ref">
+				<xr:TypeId>328d23d3-17e3-46ee-9997-e3b04fd6d21e</xr:TypeId>
+				<xr:ValueId>61d47a1a-9be0-4c93-9176-7d0d4a7b287e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыКонтрагентов" category="Manager">
+				<xr:TypeId>db6b2f6c-d8b3-4a41-82c2-2bebfadeef66</xr:TypeId>
+				<xr:ValueId>2fdfa54b-f4c4-44c1-be81-955e87747c1b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыКонтрагентов" category="List">
+				<xr:TypeId>61101974-9198-416f-aca9-5a0468dd59e8</xr:TypeId>
+				<xr:ValueId>c521dfac-a4f4-42e3-8868-04de35a2e4f3</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ВидыКонтрагентов</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Виды контрагентов</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="f543c88a-e4ba-4001-a25e-715833c18217">
+				<Properties>
+					<Name>Поставщик</Name>
+					<Synonym/>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="274e2b1c-f76c-48d4-bb1c-adb1478fb297">
+				<Properties>
+					<Name>Покупатель</Name>
+					<Synonym/>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9d576069-1955-440d-8f64-59a5f1beed10">
+				<Properties>
+					<Name>ПоставщикИПокупатель</Name>
+					<Synonym/>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

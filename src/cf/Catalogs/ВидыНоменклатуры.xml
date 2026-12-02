@@ -1,2 +1,91 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="2.19"><Catalog uuid="083d4c1c-f613-4a15-93fa-bf803b22e493"><InternalInfo><xr:GeneratedType name="CatalogObject.ВидыНоменклатуры" category="Object"><xr:TypeId>dc74a783-9275-4181-aed7-146f510f9ab5</xr:TypeId><xr:ValueId>842119ba-f6c6-4281-92ce-53e563ea942f</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="CatalogRef.ВидыНоменклатуры" category="Ref"><xr:TypeId>ac9fabfb-cd63-4993-bbbe-59e9c0c80115</xr:TypeId><xr:ValueId>81de94b0-6971-4ed7-b08f-e0d46faadf70</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="CatalogSelection.ВидыНоменклатуры" category="Selection"><xr:TypeId>7f892fda-b061-44fd-a583-bcfed1df8cf1</xr:TypeId><xr:ValueId>f6fad075-57f7-4e89-b2de-984531686144</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="CatalogList.ВидыНоменклатуры" category="List"><xr:TypeId>9e2185b2-ff1d-46a9-92fc-623d82e620d5</xr:TypeId><xr:ValueId>9e169e87-03b1-4c17-8ca3-a5e185bc885b</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="CatalogManager.ВидыНоменклатуры" category="Manager"><xr:TypeId>48349089-99a3-4444-8197-2f10d7597d19</xr:TypeId><xr:ValueId>497e99bc-eadb-4a58-a86e-e20979d93ecb</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>ВидыНоменклатуры</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Виды номенклатуры</v8:content></v8:item></Synonym><CodeLength>9</CodeLength><DescriptionLength>100</DescriptionLength><Hierarchical>true</Hierarchical></Properties><ChildObjects></ChildObjects></Catalog></MetaDataObject>
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<Catalog uuid="083d4c1c-f613-4a15-93fa-bf803b22e493">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ВидыНоменклатуры" category="Object">
+				<xr:TypeId>dc74a783-9275-4181-aed7-146f510f9ab5</xr:TypeId>
+				<xr:ValueId>842119ba-f6c6-4281-92ce-53e563ea942f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ВидыНоменклатуры" category="Ref">
+				<xr:TypeId>ac9fabfb-cd63-4993-bbbe-59e9c0c80115</xr:TypeId>
+				<xr:ValueId>81de94b0-6971-4ed7-b08f-e0d46faadf70</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ВидыНоменклатуры" category="Selection">
+				<xr:TypeId>7f892fda-b061-44fd-a583-bcfed1df8cf1</xr:TypeId>
+				<xr:ValueId>f6fad075-57f7-4e89-b2de-984531686144</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ВидыНоменклатуры" category="List">
+				<xr:TypeId>9e2185b2-ff1d-46a9-92fc-623d82e620d5</xr:TypeId>
+				<xr:ValueId>9e169e87-03b1-4c17-8ca3-a5e185bc885b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ВидыНоменклатуры" category="Manager">
+				<xr:TypeId>48349089-99a3-4444-8197-2f10d7597d19</xr:TypeId>
+				<xr:ValueId>497e99bc-eadb-4a58-a86e-e20979d93ecb</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ВидыНоменклатуры</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Виды номенклатуры</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Hierarchical>true</Hierarchical>
+			<HierarchyType>HierarchyFoldersAndItems</HierarchyType>
+			<LimitLevelCount>false</LimitLevelCount>
+			<LevelCount>2</LevelCount>
+			<FoldersOnTop>true</FoldersOnTop>
+			<UseStandardCommands>true</UseStandardCommands>
+			<Owners/>
+			<SubordinationUse>ToItems</SubordinationUse>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>100</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+			<CodeSeries>WholeCatalog</CodeSeries>
+			<CheckUnique>true</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<DefaultPresentation>AsDescription</DefaultPresentation>
+			<Characteristics/>
+			<PredefinedDataUpdate>Auto</PredefinedDataUpdate>
+			<EditType>InDialog</EditType>
+			<QuickChoice>false</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<InputByString>
+				<xr:Field>Catalog.ВидыНоменклатуры.StandardAttribute.Description</xr:Field>
+				<xr:Field>Catalog.ВидыНоменклатуры.StandardAttribute.Code</xr:Field>
+			</InputByString>
+			<SearchStringModeOnInputByString>Begin</SearchStringModeOnInputByString>
+			<FullTextSearchOnInputByString>DontUse</FullTextSearchOnInputByString>
+			<ChoiceDataGetModeOnInputByString>Directly</ChoiceDataGetModeOnInputByString>
+			<DefaultObjectForm/>
+			<DefaultFolderForm/>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<DefaultFolderChoiceForm/>
+			<AuxiliaryObjectForm/>
+			<AuxiliaryFolderForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<AuxiliaryFolderChoiceForm/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<BasedOn/>
+			<DataLockFields/>
+			<DataLockControlMode>Managed</DataLockControlMode>
+			<FullTextSearch>Use</FullTextSearch>
+			<ObjectPresentation/>
+			<ExtendedObjectPresentation/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<CreateOnInput>Use</CreateOnInput>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+			<DataHistory>DontUse</DataHistory>
+			<UpdateDataHistoryImmediatelyAfterWrite>false</UpdateDataHistoryImmediatelyAfterWrite>
+			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>
